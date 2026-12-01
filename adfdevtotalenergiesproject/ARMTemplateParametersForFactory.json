@@ -1,0 +1,78 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevtotalenergiesproject"
+		},
+		"ADLS_SQL_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_ONPrem_SqlServer_DW_password": {
+			"value": ""
+		},
+		"LS_Parent_SqlServer_DW_password": {
+			"value": ""
+		},
+		"LS_Parent_SqlServer_DW1_password": {
+			"value": ""
+		},
+		"LS_Parent_SqlServer_DW2_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TBLLKUP_password": {
+			"value": ""
+		},
+		"ADLS_SQL_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevtotalenergiesproj.dfs.core.windows.net/"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_server": {
+			"value": "RAJNISH-PC\\SQLEXPRESS"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_userName": {
+			"value": "rajnishlog"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_server": {
+			"value": "RAJNISH-PC\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_userName": {
+			"value": "rajnishlog"
+		},
+		"LS_Parent_SqlServer_DW1_properties_typeProperties_server": {
+			"value": "RAJNISH-PC\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_DW1_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_Parent_SqlServer_DW1_properties_typeProperties_userName": {
+			"value": "rajnishlog"
+		},
+		"LS_Parent_SqlServer_DW2_properties_typeProperties_server": {
+			"value": "RAJNISH-PC\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_DW2_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_Parent_SqlServer_DW2_properties_typeProperties_userName": {
+			"value": "rajnishlog"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
+			"value": "RAJNISH-PC\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
+			"value": "rajnishlog"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/6ded485e-a225-4735-8c3b-61b5f564aa52/resourcegroups/rg_dev_chevronproject/providers/Microsoft.DataFactory/factories/adf-dev-chevronproject/integrationruntimes/integrationRuntime1"
+		}
+	}
+}
